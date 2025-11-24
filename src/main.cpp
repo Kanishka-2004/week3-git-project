@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Week 3 Git Project - CMake  Build Successful!" << endl;
+    cout << "Math Feature Active" << endl;
     return 0;
 }
